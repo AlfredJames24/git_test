@@ -1,0 +1,8 @@
+Hello, 
+I am Alfred and here I am starting from the basics. I want to be a full-stack web developer
+and I will be using GitHub do document my progress. 
+
+In 6 months I see myself working as a full-stack developer and applying my skills. 
+I'll start from scratch and build my way up. 
+
+I'll come back and add a text to this after 6 months saying that I made it.
